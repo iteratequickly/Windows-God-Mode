@@ -2,6 +2,11 @@
 
 > Unlock every built-in Windows settings panel in one place.
 
+![Platform](https://img.shields.io/badge/Platform-Windows-blue)
+![PowerShell](https://img.shields.io/badge/PowerShell-5.1%2B-blue)
+![Licence](https://img.shields.io/badge/Licence-MIT-green)
+[![Downloads](https://img.shields.io/github/downloads/iteratequickly/Windows-God-Mode/total.svg?label=Downloads)](https://github.com/iteratequickly/Windows-God-Mode/releases)
+
 ---
 
 ## What is this?
